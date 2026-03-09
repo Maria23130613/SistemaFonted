@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Congreso Tecnológico</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="menu">
+<h1>Congreso Tecnológico</h1>
+
+<nav>
+<a href="#home">Inicio</a>
+<a href="#programa">Programa</a>
+<a href="#ponencias">Ponencias</a>
+<a href="#memoria">Memoria</a>
+<a href="#registro">Registro</a>
+<a href="#pagos">Pagos</a>
+</nav>
+</header>
+
+
+<!-- HOME -->
+<section id="home" class="banner">
+
+<h2>Congreso Internacional 2024</h2>
+<p>05 - 08 Marzo | Torreon</p>
+
+<div class="info-grid">
+
+<div class="card">
+<h3>Fechas</h3>
+<p>05 al 08 de Marzo</p>
+</div>
+
+<div class="card">
+<h3>Sede</h3>
+<p>Centro de Convenciones TRC</p>
+</div>
+
+<div class="card">
+<h3>Registro</h3>
+<p>Inscríbete al congreso</p>
+</div>
+
+</div>
+
+<img class="paypal" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg">
+
+</section>
+
+
+<!-- PROGRAMA -->
+<section id="programa">
+
+<h2>Programa</h2>
+
+<div class="filtros">
+<button>Dia 1</button>
+<button>Dia 2</button>
+<button>Taller</button>
+<button>Conferencia</button>
+</div>
+
+<div class="agenda">
+
+<div class="evento">
+<p>09:00</p>
+<p>Conferencia Magistral</p>
+<p>Sala A</p>
+</div>
+
+<div class="evento">
+<p>10:30</p>
+<p>Taller de Innovación</p>
+<p>Sala B</p>
+</div>
+
+<div class="evento">
+<p>12:00</p>
+<p>Mesa Redonda</p>
+<p>Sala C</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PONENCIAS -->
+<section id="ponencias">
+
+<h2>Ponencias</h2>
+
+<div class="ponencias-grid">
+
+<div class="ponencia">
+<h3>IA en Educación</h3>
+<p>Autor: </p>
+<button>Ver detalle</button>
+</div>
+
+<div class="ponencia">
+<h3>Sustentabilidad</h3>
+<p>Autor: </p>
+<button>Ver detalle</button>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MEMORIA -->
+<section id="memoria">
+
+<h2>Memoria del Congreso</h2>
+
+<div class="filtros">
+<button>2025</button>
+<button>2026</button>
+<button>Tecnología</button>
+<button>Educación</button>
+</div>
+
+<div class="memoria-grid">
+
+<div class="pdf">
+<h4>IA en Educación</h4>
+<p>Autor:</p>
+<p>Año: 2026</p>
+<a href="#">Ver PDF</a>
+</div>
+
+<div class="pdf">
+<h4>Robótica</h4>
+<p>Autor: </p>
+<p>Año:2026 </p>
+<a href="#">Ver PDF</a>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- REGISTRO -->
+<section id="registro">
+
+<h2>Registro</h2>
+
+<form id="formRegistro">
+
+<label>Tipo:</label>
+<select id="tipo">
+<option value="">Selecciona</option>
+<option value="ponente">Ponente</option>
+<option value="participante">Participante</option>
+</select>
+
+<div id="ponenteCampos">
+
+<input type="text" placeholder="Título de ponencia">
+
+<textarea placeholder="Resumen"></textarea>
+
+<input type="text" placeholder="Área temática">
+
+</div>
+
+<div id="participanteCampos">
+
+<input type="text" placeholder="Institución">
+
+<select>
+<option>Presencial</option>
+<option>Virtual</option>
+</select>
+
+</div>
+
+<button type="submit">Registrarse</button>
+
+</form>
+
+</section>
+
+
+<!-- PAGOS -->
+<section id="pagos">
+
+<h2>Pagos</h2>
+
+<div class="pagos-flex">
+
+<div class="precio">
+<h3>Ponente</h3>
+<p>$1000</p>
+<a href="#">Pagar</a>
+</div>
+
+<div class="precio">
+<h3>Participante</h3>
+<p>$1500</p>
+<a href="#">Pagar</a>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+<p>Congreso 2026</p>
+</footer>
+
+
+</body>
+</html>
